@@ -1628,7 +1628,6 @@ p.MsoHeading7, li.MsoHeading7, div.MsoHeading7, .heading7
 /* ----------------------------------*/
   /* Use the following Jama Connect classes to style the ToC, ToF, and ToT.*/
   /* Trail the CSS property value with !important;*/
-  /* https://jamaservice.atlassian.net/wiki/spaces/EN/pages/1714126862/iText+Table+of...+Styling*/
 
 /*
 .table-of-reference-page-break {
