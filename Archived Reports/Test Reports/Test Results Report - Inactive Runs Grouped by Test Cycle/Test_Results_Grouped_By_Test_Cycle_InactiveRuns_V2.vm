@@ -65,8 +65,7 @@ Content-Type: multipart/related; boundary="----=_NextPart_01D506B0.1F52D2B0"
 ##
 ##  Report Issue list
 #########################################################################################################################
-##  
-##  https://jama-arolufs.jamacloud.com/perspective.req#/containers/2444332?projectId=20374
+##
 ##
 #########################################################################################################################
 #########################################################################################################################
@@ -1710,8 +1709,7 @@ and will automatically generate to the report, considering these circumstances:
     o The TOF will include Figures if they have a figcaption in Jama. 
     o The ToT will include Tables if they have a caption in Jama. 
 
-Use the following Jama Connect classes to style the ToC, ToF, and ToT and trail the CSS property value with !important; 
-https://jamaservice.atlassian.net/wiki/spaces/EN/pages/1714126862/iText+Table+of...+Styling
+Use the following Jama Connect classes to style the ToC, ToF, and ToT and trail the CSS property value with !important;
 ********************************************************************************************************/
 /*
 .table-of-reference-page-break {

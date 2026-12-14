@@ -69,8 +69,7 @@ Content-Type: multipart/related; boundary="----=_NextPart_01D506B0.1F52D2B0"
 ##
 ##  Report Issue list
 #########################################################################################################################
-##  
-##  https://jama-arolufs.jamacloud.com/perspective.req#/containers/2444332?projectId=20374
+##
 ##
 #########################################################################################################################
 #########################################################################################################################
@@ -1001,11 +1000,7 @@ w\:* {behavior:url(#default#VML);}
   mso-font-signature:-536870145 1342185562 0 0 415 0;}
 #else
   @import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400;0,700;1,400;1,700&display=swap');
-  #*
-  @font-face {
-  font-family: Arial;
-  src: url(https://jama-arolufs.jamacloud.com/attachment/89605/Arial.ttf);}
-  *#
+
   
 #end
  /* Style Definitions */
